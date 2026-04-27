@@ -1,0 +1,190 @@
+
+* {
+    margin: 0%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 0%;
+    box-sizing: border-box;
+}
+a {
+    text-decoration: none;
+}
+header {
+    background-color: lightgrey;
+    color: black;
+    text-align: center;
+    padding: 10px;
+    width: 100%;
+}
+
+header nav ul li {
+    display: inline;
+    margin-left: 40px;
+}
+
+.sub-nav {
+    background-color: aliceblue;
+    color: black;
+    text-align: center;
+    padding: 6px;
+}
+
+.sub-nav span {
+    color: blue;
+}
+
+.hero {
+    text-align: center;
+    padding-top: 50px;
+    background: #000;
+    color: white;
+    height: 450px;
+}
+
+.hero h1 {
+    margin-bottom: 10px;
+}
+ .link {
+    padding-top: 15px;
+ }
+ 
+ .link a {
+    padding: 10px;
+ }
+
+ .second {
+    background-color: rgb(244, 237, 237);
+    color: black;
+    height: 90vh;
+    text-align: center;
+    padding-top: 40px;
+ }
+
+ .second h1 {
+    margin-bottom: 6px;
+}
+
+.second p {
+    margin-top: 10px;
+}
+.second img {
+    margin-top: 20px;
+}
+
+.main {
+    display: flex;
+    margin: 10px;
+}
+
+.box {
+    width: 49%;
+    background-color: black;
+    color:white;
+    margin: 10px;
+    text-align: center;
+    padding-top: 10px;
+}
+.box h6 {
+    padding: 10px;
+}
+
+.outer {
+    display: flex;
+    margin: 10px;
+}
+.box2 {
+    text-align: center;
+    padding-top: 12px;
+}
+.box2 img {
+    width: 600px;
+    margin: 6px;
+}
+.box3 img {
+    width: 600px;
+    margin: 6px;
+  text-align: center;
+    padding-top: 12px;
+}
+
+.box3 h2 p {
+    text-align: center;
+}
+ .ipad {
+    background-color: rgb(233, 228, 228);
+    display: flex;
+ }
+
+ .first {
+      width: 50%;
+      padding: 30px;
+ }
+
+ .ipad-text {
+    padding-top: 10%;
+    text-align: center;
+    width: 50%;
+ }
+
+ .btn {
+    margin-top: 12px;
+ }
+
+ .btn button {
+    border: 2px solid gray;
+    padding: 14px;
+    border-radius: 30px;
+    color: black;
+ }
+
+ .text {
+    background-color: white;
+    text-align: center;
+    padding-top: 30px;
+    color: black;
+    padding-right: 10%;
+    padding-left: 10%;
+ }
+
+ .main-footer {
+    display: flex;
+    justify-content: space-around;
+ }
+
+ footer {
+color: white;
+background-color: black;
+padding: 40px;
+ }
+
+ footer ul {
+    list-style: none;
+ }
+
+ footer ul li {
+    margin-bottom: 10px;
+ }
+
+
+  .footer-text {
+    margin-top: 50px;
+  }
+ .footer-text p {
+    margin-left: 70px;
+ }
+
+ .footer-text span {
+    color: blue;
+ }
+
+ .footer-nav {
+    margin-left: 14px;
+ }
+
+ .footer-nav ul  {
+    list-style: none;
+ }
+
+ .footer-nav ul li {
+    display: inline;
+    margin-left: 20px;
+ }

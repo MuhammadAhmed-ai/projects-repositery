@@ -1,0 +1,73 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body{
+    background-color: gray;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+.stopwatch{
+    background-color: black;
+    padding:  20px 45px;
+    border-radius: 10px ;
+
+}
+
+.timerdisplay{
+    font-size: 35px;
+    font-weight: bold;
+
+}
+
+.buttons{
+    margin-top: 20px;
+    
+}
+
+.btn1{
+font-size: 20px;
+background: none;
+border: none;
+color: white;
+background-color: green;
+padding: 10px 6px;
+margin-inline: 5px;
+border-radius: 8px;
+/* cursor: pointer; */
+}
+
+.btn2{
+font-size: 20px;
+margin-inline: 5px;
+border-radius: 8px;
+background: none;
+border: none;
+color: white;
+background-color: red;
+padding: 10px 6px;
+margin-inline: 5px;
+border-radius: 8px;
+cursor: pointer;
+}
+.btn3{
+font-size: 20px;
+margin-inline: 5px;
+border-radius: 8px;
+background: none;
+border: none;
+color: white;
+background-color: blue;
+padding: 10px 6px;
+margin-inline: 5px;
+border-radius: 8px;
+cursor: pointer;
+}

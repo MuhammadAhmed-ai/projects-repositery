@@ -1,0 +1,122 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #fcfcfc; /* Light off-white */
+    overflow-x: hidden; /* Prevent horizontal scroll from floating items */
+}
+
+.hero-brands {
+    position: relative;
+    width: 100%;
+    min-height: 100vh; /* Takes full screen height */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 0;
+}
+
+.main-container {
+    position: relative; /* Context for absolute children */
+    width: 90%;
+    max-width: 1400px; /* Wide area for scattering */
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Central Text Styling */
+.center-content {
+    text-align: center;
+    max-width: 600px;
+    z-index: 10; /* Keeps text above logos if they overlap */
+    background-color: #fcfcfc; /* Small bg to clear logos behind text */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.center-content h1 {
+    font-size: 48px;
+    color: #2e266f;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.center-content p {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Base style for ALL logo boxes */
+.logo-box {
+    position: absolute; /* Crucial for scattering */
+    background: #fff;
+    border: 1px solid #eaeaea;
+    padding: 10px;
+    border-radius: 4px; /* Optional slight curve */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.03); /* Soft shadow */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+    z-index: 5;
+}
+
+.logo-box img {
+    max-width: 110px; /* Adjust based on your logo sizes */
+    max-height: 50px;
+    height: auto;
+    width: auto;
+}
+
+.logo-box:hover {
+    transform: scale(1.1); /* Subtle grow on hover */
+    z-index: 15; /* Bring to front on hover */
+}
+
+/* =========================================
+   INDIVIDUAL LOGO POSITIONING (The Scatter)
+   ========================================= 
+   These values are rough estimates to match
+   your image. Adjust %, px to fine-tune.
+*/
+
+/* --- TOP ROW --- */
+.logo-top-left-1 { top: 10%; left: 15%; }
+.logo-top-left-2 { top: 15%; left: 5%; } /* e.g., Broadway */
+.logo-top-center-1 { top: 5%; left: 35%; }
+.logo-top-center-2 { top: 8%; left: 50%; }
+.logo-top-right-1 { top: 12%; right: 20%; } /* e.g., Suaad */
+.logo-top-right-2 { top: 5%; right: 10%; } /* e.g., Imtiaz */
+
+/* --- LEFT SIDE --- */
+.logo-left-mid-1 { top: 35%; left: 8%; } /* e.g., Incogo */
+.logo-left-mid-2 { top: 45%; left: 18%; } /* e.g., Meals */
+.logo-left-bottom-1 { top: 55%; left: 5%; } /* e.g., Fay */
+.logo-left-bottom-2 { bottom: 25%; left: 15%; } /* e.g., AP */
+
+/* --- RIGHT SIDE --- */
+.logo-right-mid-1 { top: 30%; right: 15%; } /* e.g., Pugilist */
+.logo-right-mid-2 { top: 40%; right: 5%; } /* e.g., P (blue logo) */
+.logo-right-bottom-1 { bottom: 35%; right: 18%; } /* e.g., Zil */
+.logo-right-bottom-2 { bottom: 25%; right: 8%; } /* e.g., SL Basics */
+
+/* --- BOTTOM ROW --- */
+.logo-bottom-center-1 { bottom: 15%; left: 30%; }
+.logo-bottom-center-2 { bottom: 10%; left: 45%; } /* e.g., Hilal */
+.logo-bottom-left-1 { bottom: 10%; left: 10%; } /* e.g., Johnson&Johnson */
+.logo-bottom-right-1 { bottom: 18%; right: 30%; } /* e.g., ChaseValue */
+.logo-bottom-right-2 { bottom: 10%; right: 20%; } /* e.g., Dawood Hercules */
+.logo-bottom-far-right { bottom: 5%; right: 5%; } /* e.g., Abbott */
+
+
